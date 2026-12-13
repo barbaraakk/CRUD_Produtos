@@ -25,8 +25,9 @@ A aplicação foi desenvolvida em **Python 3** utilizando o banco de dados **SQL
 
 1- Clone este repositório:
 
-git clone https://github.com/seu-usuario/crud_produtos.git
-cd crud_produtos
+git clone https://github.com/barbaraakk/CRUD_Produtos.git
+cd CRUD_Produtos
+python main.py
 
 2- Execute a aplicação:
 
